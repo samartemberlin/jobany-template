@@ -29,5 +29,19 @@ Skip this page if someone gave you a Google client ID and secret for Jobany.
 8. **Store both** in your private repository under **Settings → Secrets and variables → Actions**, as `GOOGLE_CLIENT_ID` and
    `GOOGLE_CLIENT_SECRET`. Never paste them into a chat or a file in the repository.
 
-Then sign in with the Google account used for the job search, by running Jobany's `connect google`. If Google asks for
-verification or shows a warning, stop and ask the person who runs Jobany.
+## Give Jobany access
+
+1. Run Jobany's `connect google`. It opens a Google page.
+2. Choose the Google account used **for the job search**, not your private one and not the one that owns the app.
+3. Press **Allow**. Jobany can then make files in this Drive and open only those; it can't see anything else there.
+4. Note the account and today's date in [inventory.md](inventory.md).
+
+If Google asks for verification or shows a warning, stop and ask the person who runs Jobany.
+
+## Keep the access
+
+- Don't remove Jobany under [Google Account → Connections](https://myaccount.google.com/connections), and don't delete the
+  Google project or its client. Each of these ends the access at once.
+- Deleting files in Drive doesn't end it. But don't delete the folder `Job search`: cards link to the documents in it.
+- It also ends after 6 months without a run.
+- To renew it, run `connect google` again and press **Allow**.
