@@ -1,0 +1,20 @@
+# What is searched and what is dropped. An example until Claude has asked you what you look for.
+# A dropped job is never seen, a wrongly passed one only costs a scoring call: when unsure, let it pass.
+# A phrase matches whole words; "re:" starts a regular expression.
+places:
+  anywhere: false
+  keep: [Berlin, Remote]
+  drop: []
+employment: { keep: [], remote_only: [] }      # empty = all
+company_exclude: []
+text_exclude: []
+languages: { en: { read: C1, write: C1, speak: C1 } }
+years_experience: 1
+linkedin_locations:
+  - { location: "Berlin, Germany" }
+sources: { companies: [], drop: [], linkedin: true }
+profiles:
+  - name: Events
+    search_terms: [Event Coordinator, Eventmanagement]
+    title_include: [event, veranstaltung]
+    title_exclude: []

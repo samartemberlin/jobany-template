@@ -1,0 +1,10 @@
+# How the search runs. Unknown keys are errors.
+timezone: Europe/Berlin
+min_score: 3                 # jobs below it go to Irrelevant
+providers: [claude]          # who may read about.md and scoring.md
+scoring_cap: 300             # most jobs scored per run
+run_minutes: 85              # the workflow is cut off at 90
+linkedin_descriptions: 150
+max_cards: 60                # best first; the rest wait for the next run
+archive_after_days: 30       # old cards in Irrelevant and Closed
+labels: []                   # optional colours
