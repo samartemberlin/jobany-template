@@ -6,5 +6,5 @@ min_score: 3                 # jobs below this score go to Irrelevant
 scorer:
   provider: claude            # only claude for now
   model: haiku                # which Claude model scores jobs
-run_minutes: 240             # total budget for the nightly run in minutes
+run_minutes: 240             # time for a whole nightly run; on GitHub's machines set 60
 archive_after_days: 30       # cards in Irrelevant or Closed are archived after this many days

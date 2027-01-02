@@ -1,6 +1,5 @@
-# Adjustments to the AI score. Each item: id, label, points (non-zero integer), when.
-# Optional: group (only the strongest in a group counts).
-# Optional: max_total — when this point counts, the final score is at most this value.
-# Setup fills these in from your scoring conversation.
-# - { id: long_commute, label: "daily commute over 1 hour", points: -1, when: "office only, more than 1 hour from the user's home" }
+# What adds to or takes off the fit the AI gives. Code does the sum. `when` tells the AI when a point applies.
+# Optional: of a `group` only the strongest counts; with `max_total` the final score can't be higher than that.
+# To add points, replace the [] with lines like this:
+#   - { id: driving, label: "driving licence needed", points: -1, when: "driving licence required" }
 []

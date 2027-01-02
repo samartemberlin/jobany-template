@@ -1,10 +1,22 @@
-# Which jobs pass. Search wide; drop only what is certainly wrong; leave the rest to the score.
+# Which jobs pass, decided without AI. Search wide, drop only what is certainly wrong, leave the rest to the score.
+# To fill an empty list, replace its [] with lines like the examples.
+
 places:
-  keep: []   # job must list at least one of these places; empty means anywhere
-  drop: []   # drop a job for a dropped place only if it also lists no wanted place
+  keep: []    # a job must name at least one of these; empty means anywhere
+  drop: []    # a job in one of these is dropped, unless it also names a wanted place
+
 employment:
-  drop: []   # employment types to drop; names: full_time part_time contract internship temporary freelance
-want: []     # title must match at least one group; empty means all titles pass
-             # - { profile: Events, title: [event, veranstaltung, "re:\\bfestival\\b"] }
-drop: []     # ordered drop rules; each needs id, why, and one of title/text/company/employment
-             # - { id: NO_SALES, title: [sales, vertrieb], why: "no sales jobs" }
+  drop: []    # full_time, part_time, contract, internship, temporary, freelance
+
+# The title must match at least one group; empty means every title passes. Words also match inside longer words.
+#   - profile: Events
+#     title: [event, veranstaltung]
+want: []
+
+# Checked from top to bottom. Each rule looks at one of title, text, company or employment and needs a why.
+# Whole words only: write "re:entwickler" to also find "Softwareentwickler". `unless` saves titles with these words.
+#   - id: SALES
+#     title: [sales, vertrieb]
+#     unless: [assistant]
+#     why: "no sales jobs"
+drop: []

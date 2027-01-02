@@ -60,7 +60,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: samartemberlin/jobany
-          ref: 0a5af8bd7ecd290f41623e461ea12379db6ff2e3
+          ref: efa099a32daed7306aec90d7fa66f3d1e6c8b98c
           path: _jobany
           persist-credentials: false
 

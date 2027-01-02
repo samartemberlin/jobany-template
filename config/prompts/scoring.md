@@ -1,26 +1,24 @@
 # Scoring guide
 
-The fit (0–10) is how likely the candidate is to apply, not whether they would be hired.
-Deductions are in points.yml; do not include them here.
+The fit, 0 to 10, says how likely the candidate is to apply, not whether they would be hired.
+Ignore everything in the list of points, good or bad: it is added separately.
 
-## What the candidate would do all day
+## What the candidate would do all day, by weight
 
-List the types of work, from most to least important, with a weight for each.
+Not filled in yet.
 
-## Employers
+## Employers, by weight
 
-List the kinds of employer the candidate prefers and why, with a weight; and those to avoid.
+Not filled in yet.
 
-## What each fit score means
+## What scores 0 to 1
 
-0: the candidate would not apply under any circumstances.
-1: almost certainly not — only if no other option existed.
-Setup fills in the full scale up to 10 (applying today).
+Not filled in yet.
 
-## Example jobs
+## Rated examples
 
-Add at least ten real jobs with the fit and the reason. Format: fit 7, german_good −2 = 5.
+Not filled in yet.
 
 ## How to write the reason
 
-One sentence on the fit; then the strongest point for and against.
+One or two sentences: what fits best, and what speaks against it.
