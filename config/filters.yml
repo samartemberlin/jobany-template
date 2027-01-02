@@ -1,0 +1,8 @@
+# Which jobs pass. Search wide; drop only what is certainly wrong; leave the rest to the score.
+places:
+  keep: []   # job must be in one of these places; empty means anywhere
+  drop: []   # always drop these places
+employment:
+  drop: []   # employment types to drop; names: full_time part_time contract internship temporary freelance
+want: []     # title must match at least one group; empty means all titles pass
+drop: []     # ordered drop rules; each needs id, why, and one of title/text/company/employment

@@ -1,0 +1,10 @@
+workspace_id: ""             # Trello workspace id, filled in by setup
+board_id: ""                 # Trello board id, filled in by setup
+drive_root_id: ""            # Google Drive root folder id, filled in by setup
+timezone: Europe/Berlin      # IANA time zone
+min_score: 3                 # jobs below this score go to Irrelevant
+scorer:
+  provider: claude            # only claude for now
+  model: haiku                # which Claude model scores jobs
+run_minutes: 240             # total budget for the nightly run in minutes
+archive_after_days: 30       # cards in Irrelevant or Closed are archived after this many days

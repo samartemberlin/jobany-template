@@ -1,0 +1,4 @@
+# Adjustments to the AI score. Each item: id, label, points (non-zero integer), when.
+# Optional: group (only the strongest in a group counts), max_total (cap for this group).
+# Setup fills these in from your scoring conversation.
+[]
