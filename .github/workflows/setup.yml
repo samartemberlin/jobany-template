@@ -1,0 +1,23 @@
+name: setup
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: board
+  queue: max
+
+jobs:
+  setup:
+    uses: samartemberlin/jobany/.github/workflows/setup.yml@da9c5e72b2c221713936e2a115b1a4f17c910948
+    with:
+      runner: ${{ vars.RUNNER }}
+    secrets:
+      TRELLO_KEY: ${{ secrets.TRELLO_KEY }}
+      TRELLO_TOKEN: ${{ secrets.TRELLO_TOKEN }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}

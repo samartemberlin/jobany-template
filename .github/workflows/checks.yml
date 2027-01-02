@@ -18,7 +18,8 @@ jobs:
           persist-credentials: false
 
       - name: actionlint
-        run: pipx run --spec actionlint-py==1.7.12.25 actionlint .github/workflows/*.yml
+        # It doesn't know "queue: max" yet.
+        run: pipx run --spec actionlint-py==1.7.12.25 actionlint -ignore 'unexpected key "queue"' .github/workflows/*.yml
 
       - name: zizmor
         run: pipx run zizmor==1.34.0 .github/workflows/*.yml
