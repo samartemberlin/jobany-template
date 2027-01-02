@@ -1,0 +1,5 @@
+# What adds to or takes off the fit the AI gives. Code does the sum. `when` tells the AI when a point applies.
+# Optional: of a `group` only the strongest counts; with `max_total` the final score can't be higher than that.
+# To add points, replace the [] with lines like this:
+#   - { id: driving, label: "driving licence needed", points: -1, when: "driving licence required" }
+[]
