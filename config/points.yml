@@ -1,4 +1,6 @@
 # Adjustments to the AI score. Each item: id, label, points (non-zero integer), when.
-# Optional: group (only the strongest in a group counts), max_total (cap for this group).
+# Optional: group (only the strongest in a group counts).
+# Optional: max_total — when this point counts, the final score is at most this value.
 # Setup fills these in from your scoring conversation.
+# - { id: long_commute, label: "daily commute over 1 hour", points: -1, when: "office only, more than 1 hour from the user's home" }
 []

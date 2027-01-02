@@ -1,8 +1,10 @@
 # Which jobs pass. Search wide; drop only what is certainly wrong; leave the rest to the score.
 places:
-  keep: []   # job must be in one of these places; empty means anywhere
-  drop: []   # always drop these places
+  keep: []   # job must list at least one of these places; empty means anywhere
+  drop: []   # drop a job for a dropped place only if it also lists no wanted place
 employment:
   drop: []   # employment types to drop; names: full_time part_time contract internship temporary freelance
 want: []     # title must match at least one group; empty means all titles pass
+             # - { profile: Events, title: [event, veranstaltung, "re:\\bfestival\\b"] }
 drop: []     # ordered drop rules; each needs id, why, and one of title/text/company/employment
+             # - { id: NO_SALES, title: [sales, vertrieb], why: "no sales jobs" }
