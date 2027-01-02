@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   check-connections:
-    uses: samartemberlin/jobany/.github/workflows/check-connections.yml@6351ce62a75f1491cad8f7df8b7a274a6036259c
+    uses: samartemberlin/jobany/.github/workflows/check-connections.yml@da9c5e72b2c221713936e2a115b1a4f17c910948
     with:
       runner: ${{ vars.RUNNER }}
     secrets:
