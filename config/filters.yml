@@ -8,7 +8,7 @@ places:
 employment:
   drop: []    # full_time, part_time, contract, internship, temporary, freelance
 
-# The title must match at least one group; empty means every title passes. Words also match inside longer words.
+# The title must match at least one group; empty means every title passes. Words of 4 or more letters also match inside longer words.
 #   - profile: Events
 #     title: [event, veranstaltung]
 want: []

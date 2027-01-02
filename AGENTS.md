@@ -26,6 +26,7 @@ To change `config/`:
 
 1. Change it on a branch.
 2. Sources, filters and the minimum score: run `what-if`. Prompts and points: run `score-test`; `what-if` can't show their effect.
+   For new sources or search words add `-f 'inputs[search]=changed'`, or nothing is searched.
 3. Show the user in plain words what is gained and lost, lost picks first.
 4. Merge to `main` only after the user says yes, with the reason in the commit message.
 
